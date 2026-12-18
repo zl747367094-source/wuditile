@@ -82,15 +82,15 @@ gtag('config', 'GTM-N7T9C82T');
   .topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   header.nav{position:sticky;top:0;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.06);z-index:100}
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px;gap:18px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;flex-shrink:0}
   .logo-mark{width:36px;height:36px;border-radius:8px;background:var(--primary);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:900;letter-spacing:-1px}
-  nav.menu{display:flex;gap:20px;font-size:13.5px;font-weight:600;white-space:nowrap;flex-shrink:1}
+  nav.menu{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:600;white-space:nowrap;flex-shrink:1;margin-left:auto;margin-right:auto}
   nav.menu a{color:#444;transition:color .2s}
   nav.menu a:hover{color:var(--primary)}
   .nav-cta{background:var(--primary);color:#fff;padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap;flex-shrink:0;transition:background .2s}
   .nav-cta:hover{background:var(--primary-dark)}
-  @media(max-width:1150px){.company-name{display:none}}
+  @media(max-width:1400px){.company-name{display:none}}
   @media(max-width:920px){nav.menu{display:none}}
 
   /* Language switcher (custom native-name menu) */
@@ -183,6 +183,29 @@ gtag('config', 'GTM-N7T9C82T');
   .acc-strip{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;box-shadow:var(--shadow)}
   .acc-strip span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:600;color:#444}
 
+  /* uPVC profiles */
+  .prof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .prof-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s;display:flex;flex-direction:column}
+  .prof-card:hover{transform:translateY(-4px)}
+  .prof-visual{height:150px;background:linear-gradient(145deg,#f4f7f9,#e6edf1);display:grid;place-items:center;padding:16px;position:relative;border-bottom:1px solid var(--line)}
+  .prof-visual svg{width:100%;height:100%;max-height:118px}
+  .prof-badge{position:absolute;top:10px;left:10px;background:var(--accent);color:#fff;font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:999px;letter-spacing:.5px}
+  .prof-body{padding:18px;flex:1;display:flex;flex-direction:column}
+  .prof-body h3{font-size:16.5px;margin-bottom:7px;color:var(--ink)}
+  .prof-body p{color:var(--muted);font-size:13.3px;line-height:1.55;flex:1;margin-bottom:12px}
+  .prof-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+  .prof-tags .tag{font-size:11px;padding:3px 9px}
+  .prof-note{text-align:center;color:var(--muted);font-size:12.5px;margin-top:14px}
+  .prof-visual img.width100{width:100%;height:100%;object-fit:cover;border-radius:4px;display:block}
+  .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .gal-grid figure{margin:0;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#f4f7f9;cursor:pointer}
+  .gal-grid img{width:100%;height:230px;object-fit:cover;display:block;transition:transform .3s}
+  .gal-grid figure:hover img{transform:scale(1.04)}
+  .vid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .vid-grid video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;border-radius:8px;display:block;border:1px solid var(--line)}
+  @media(max-width:980px){.prof-grid{grid-template-columns:repeat(2,1fr)}.gal-grid{grid-template-columns:repeat(2,1fr)}.vid-grid{grid-template-columns:1fr}}
+  @media(max-width:560px){.prof-grid{grid-template-columns:1fr}.gal-grid{grid-template-columns:1fr}}
+
   /* Process */
   .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
   .step{background:#fff;border-radius:var(--radius);padding:20px 16px;text-align:center;box-shadow:var(--shadow)}
@@ -216,14 +239,14 @@ gtag('config', 'GTM-N7T9C82T');
   footer .container{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
   /* Floating contact buttons: top→bottom WhatsApp / Zalo / Email */
-  .wa-float{position:fixed;right:22px;bottom:162px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(37,211,102,.45);z-index:200;transition:filter .2s;border:none;cursor:pointer;padding:0}
-  .wa-float:hover{filter:brightness(1.12)}
+  .wa-float{position:fixed;right:22px;bottom:162px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(37,211,102,.45);z-index:200;transition:background-color .2s;border:none;cursor:pointer;padding:0;text-decoration:none}
+  .wa-float:hover{background-color:#2EE576}
   .wa-float svg{width:32px;height:32px;fill:#fff}
-  .zalo-float{position:fixed;right:22px;bottom:92px;width:60px;height:60px;border-radius:50%;background:#0180C7;display:grid;place-items:center;box-shadow:0 6px 20px rgba(1,128,199,.45);z-index:200;transition:filter .2s}
-  .zalo-float:hover{filter:brightness(1.12)}
+  .zalo-float{position:fixed;right:22px;bottom:92px;width:60px;height:60px;border-radius:50%;background:#0180C7;display:grid;place-items:center;box-shadow:0 6px 20px rgba(1,128,199,.45);z-index:200;transition:background-color .2s;text-decoration:none}
+  .zalo-float:hover{background-color:#0A97E3}
   .zalo-float b{color:#fff;font-weight:800;font-size:14px;letter-spacing:0}
-  .email-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:var(--primary);display:grid;place-items:center;box-shadow:0 6px 20px rgba(179,58,43,.45);z-index:200;transition:filter .2s;border:none;cursor:pointer;padding:0}
-  .email-float:hover{filter:brightness(1.12)}
+  .email-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:var(--primary);display:grid;place-items:center;box-shadow:0 6px 20px rgba(179,58,43,.45);z-index:200;transition:background-color .2s;border:none;cursor:pointer;padding:0}
+  .email-float:hover{background-color:#C44230}
   .email-float svg{width:30px;height:30px;fill:#fff}
   /* Email popup */
   .email-modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:500;display:none;align-items:center;justify-content:center;padding:20px}
@@ -239,19 +262,6 @@ gtag('config', 'GTM-N7T9C82T');
   .email-copy{background:var(--primary);color:#fff}
   .email-open{background:var(--green-l);color:var(--green-d)}
   .email-tip{font-size:12px;color:var(--muted);margin-top:12px;min-height:16px}
-  /* WhatsApp popup */
-  .wa-modal{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:500;display:none;align-items:center;justify-content:center;padding:20px}
-  .wa-modal.open{display:flex}
-  .wa-card{background:#fff;border-radius:16px;padding:28px;max-width:420px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative;text-align:center}
-  .wa-card h3{margin:0 0 8px;color:var(--ink);font-size:20px}
-  .wa-card p{margin:0 0 18px;color:var(--muted);font-size:14px}
-  .wa-close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:26px;color:#999;cursor:pointer;line-height:1}
-  .wa-actions{display:flex;flex-direction:column;gap:12px}
-  .wa-actions a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px;border-radius:12px;text-decoration:none;transition:opacity .2s;background:#25D366;color:#062B14}
-  .wa-actions a:hover{opacity:.85}
-  .wa-actions a.alt{background:#128C7E;color:#fff}
-  .wa-actions .num{font-size:17px;font-weight:800;direction:ltr;unicode-bidi:embed}
-  .wa-actions .lbl{font-size:12px;opacity:.85}
 </style>
 </head>
 <body>
@@ -269,6 +279,7 @@ gtag('config', 'GTM-N7T9C82T');
     <a class="logo" href="/" aria-label="WUDI TILE — back to homepage"><img src="assets/logo.png" alt="ASA Resin Roof Tiles logo" style="height:56px;border-radius:6px"><span class="company-name" style="font-size:12px;font-weight:600;color:#888;white-space:nowrap">Henan Wudi New Materials Co., Ltd.</span></a>
     <nav class="menu">
       <a href="#products">Products</a>
+      <a href="#upvc">uPVC Profiles</a>
       <a href="#advantages">Why Us</a>
       <a href="#specs">Specifications</a>
       <a href="#applications">Applications</a>
@@ -404,6 +415,122 @@ gtag('config', 'GTM-N7T9C82T');
       <img src="assets/tile-colors.jpg" alt="ASA resin roof tiles available in red, blue, grey, orange and black colors" style="width:100%;display:block">
     </div>
     <p style="text-align:center;color:var(--muted);font-size:13.5px;margin-top:10px">Available in bright red, purplish red, tangerine, gray, blue, green — custom colors supported</p>
+  </div>
+</section>
+
+<!-- UPC PROFILES -->
+<section id="upvc" style="background:#fff">
+  <div class="container">
+    <div style="text-align:center"><span class="eyebrow">uPVC Profile Systems</span></div>
+    <h2 class="sec-title">Rigid uPVC Profiles for Windows &amp; Doors</h2>
+    <p class="sec-sub">Beyond roofing, we also supply extruded uPVC (polyvinyl chloride) profiles for window and door systems — multi-chamber, lead-free and weather-resistant, with in-house extrusion lines, custom colors and OEM branding. Same factory, one container, one supplier.</p>
+    <div class="prof-grid">
+      <div class="prof-card">
+        <div class="prof-visual"><span class="prof-badge">SLIDING</span>
+          <img class="width100" src="assets/upvc-profile-section.jpg" alt="uPVC sliding window profile cross-section">
+        </div>
+        <div class="prof-body">
+          <h3>Sliding Window Series</h3>
+          <p>60 / 70 / 80 / 88 mm sliding sash and frame profiles, 2–3 chambers, smooth glide tracks for residential and commercial windows.</p>
+          <div class="prof-tags"><span class="tag">60–88 mm</span><span class="tag">2–3 chambers</span><span class="tag">Lead-free</span></div>
+          <a class="prod-link" href="#contact">Get Price List →</a>
+        </div>
+      </div>
+      <div class="prof-card">
+        <div class="prof-visual"><span class="prof-badge">CASEMENT</span>
+          <img class="width100" src="assets/upvc-profile-closeup.jpg" alt="uPVC casement window profile cross-section">
+        </div>
+        <div class="prof-body">
+          <h3>Casement / Awning Series</h3>
+          <p>60 / 65 / 70 mm inward and outward opening profiles with multi-point locking grooves and twin gasket seal for airtight performance.</p>
+          <div class="prof-tags"><span class="tag">60–70 mm</span><span class="tag">3–5 chambers</span><span class="tag">Twin gasket</span></div>
+          <a class="prod-link" href="#contact">Get Price List →</a>
+        </div>
+      </div>
+      <div class="prof-card">
+        <div class="prof-visual"><span class="prof-badge">DOOR</span>
+          <img class="width100" src="assets/upvc-bundles.jpg" alt="uPVC door profiles packed in factory">
+        </div>
+        <div class="prof-body">
+          <h3>Door &amp; Partition Series</h3>
+          <p>Reinforced door frames and sashes (80–100 mm) with steel-liner chambers, suitable for entrance doors, balcony doors and interior partitions.</p>
+          <div class="prof-tags"><span class="tag">80–100 mm</span><span class="tag">Steel-ready</span><span class="tag">High strength</span></div>
+          <a class="prod-link" href="#contact">Get Price List →</a>
+        </div>
+      </div>
+      <div class="prof-card">
+        <div class="prof-visual"><span class="prof-badge">FIXED</span>
+          <img class="width100" src="assets/upvc-warehouse.jpg" alt="uPVC profiles in warehouse stock">
+        </div>
+        <div class="prof-body">
+          <h3>Fixed Glazing &amp; Accessories</h3>
+          <p>Fixed pane frames, mullions, transoms plus a full accessory range — gaskets, glazing beads, screw covers, corners and reinforcement steel.</p>
+          <div class="prof-tags"><span class="tag">Mullion / Transom</span><span class="tag">Full accessories</span><span class="tag">OEM</span></div>
+          <a class="prod-link" href="#contact">Get Price List →</a>
+        </div>
+      </div>
+    </div>
+    <p class="prof-note">Photos show our real uPVC profile stock and extrusion cross-sections. Full dimensions and chamber designs are available in our technical catalogue.</p>
+
+    <div style="margin-top:52px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;border:1px solid var(--line);padding:30px">
+      <div style="text-align:center"><span class="eyebrow">Why uPVC Profiles</span></div>
+      <h3 style="text-align:center;font-size:24px;margin-bottom:28px">Performance Built Into Every Profile</h3>
+      <div class="adv-grid">
+        <div class="adv-item"><div class="ico">🌡️</div><h3>Thermal Insulation</h3><p>Multi-chamber structure traps air and cuts heat transfer — lower energy bills for heating and cooling.</p></div>
+        <div class="adv-item"><div class="ico">🔇</div><h3>Sound Insulation</h3><p>Sealed multi-chamber design reduces outside noise, ideal for homes near roads and cities.</p></div>
+        <div class="adv-item"><div class="ico">☀️</div><h3>UV &amp; Weather Resistant</h3><p>UV-stabilized formula resists yellowing, fading and brittleness under long-term sun exposure.</p></div>
+        <div class="adv-item"><div class="ico">🧪</div><h3>Corrosion &amp; Chemical Resistant</h3><p>Does not rust, rot or corrode — performs in coastal and humid climates where metal frames fail.</p></div>
+        <div class="adv-item"><div class="ico">🔥</div><h3>Flame Retardant</h3><p>Self-extinguishing material meets building fire-safety requirements for window and door systems.</p></div>
+        <div class="adv-item"><div class="ico">🎨</div><h3>Colors &amp; Finishes</h3><p>White, grey, black and wood-grain laminated finishes; custom colors and co-extruded caps on request.</p></div>
+      </div>
+    </div>
+
+    <div style="margin-top:52px">
+      <div style="text-align:center"><span class="eyebrow">Technical Data</span></div>
+      <h3 style="text-align:center;font-size:24px;margin-bottom:24px">uPVC Profile Specification Overview</h3>
+      <div class="spec-wrap">
+        <table class="spec-table">
+          <tr><th>Item</th><th>Sliding Series</th><th>Casement Series</th><th>Door Series</th></tr>
+          <tr><td>Frame width</td><td>60 / 70 / 80 / 88 mm</td><td>60 / 65 / 70 mm</td><td>80–100 mm</td></tr>
+          <tr><td>Chambers</td><td>2–3</td><td>3–5</td><td>3–5 (steel-ready)</td></tr>
+          <tr><td>Wall thickness</td><td>1.8–2.5 mm</td><td>1.8–2.5 mm</td><td>2.0–3.0 mm</td></tr>
+          <tr><td>Standard length</td><td colspan="3">5.8 m / 6 m (custom length available)</td></tr>
+          <tr><td>Surface finish</td><td colspan="3">White / Grey / Black / Wood-grain laminate / Co-extruded cap</td></tr>
+          <tr><td>Reinforcement</td><td>Optional galvanized steel liner</td><td>Optional galvanized steel liner</td><td>Galvanized steel liner recommended</td></tr>
+          <tr><td>Glazing</td><td colspan="3">Single / double / triple glass; 4–30 mm glazing range depending on series</td></tr>
+          <tr><td>Lead content</td><td colspan="3">Lead-free, eco-friendly formulation</td></tr>
+        </table>
+      </div>
+      <p class="prof-note">Specifications are typical ranges for reference — exact values vary by profile series. Request our full technical catalogue for drawings and tolerances.</p>
+    </div>
+
+    <div style="margin-top:52px">
+      <div style="text-align:center"><span class="eyebrow">In Our Factory</span></div>
+      <h3 style="text-align:center;font-size:24px;margin-bottom:24px">uPVC Profiles — Straight From Our Production Line</h3>
+      <div class="gal-grid">
+        <figure><img src="assets/upvc-factory-yard.jpg" alt="uPVC profiles and resin roof tiles stored at our factory" loading="lazy"></figure>
+        <figure><img src="assets/upvc-profile-section.jpg" alt="uPVC profile cross-section detail" loading="lazy"></figure>
+        <figure><img src="assets/upvc-bundles.jpg" alt="Bundled uPVC window and door profiles" loading="lazy"></figure>
+        <figure><img src="assets/upvc-warehouse.jpg" alt="uPVC profile warehouse inventory" loading="lazy"></figure>
+        <figure><img src="assets/upvc-profile-closeup.jpg" alt="uPVC profile extruded section close-up" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div style="margin-top:52px">
+      <div style="text-align:center"><span class="eyebrow">Factory Videos</span></div>
+      <h3 style="text-align:center;font-size:24px;margin-bottom:24px">See Our Production &amp; Loading</h3>
+      <div class="vid-grid">
+        <video controls preload="none" poster="assets/upvc-warehouse.jpg" src="assets/upvc-video-1.mp4">Your browser does not support the video tag.</video>
+        <video controls preload="none" poster="assets/upvc-bundles.jpg" src="assets/upvc-video-2.mp4">Your browser does not support the video tag.</video>
+        <video controls preload="none" poster="assets/upvc-profile-section.jpg" src="assets/upvc-video-3.mp4">Your browser does not support the video tag.</video>
+      </div>
+      <p class="prof-note">Press play to watch our uPVC profile production and packing. Videos are hosted locally on this site — no third-party player.</p>
+    </div>
+
+    <div style="margin-top:44px;text-align:center">
+      <p style="color:var(--muted);font-size:15px;margin-bottom:18px">Need a quotation for uPVC profiles, or want to combine profiles with resin roof tiles in one container?</p>
+      <a class="btn btn-quote" href="#contact" style="display:inline-flex">Ask for the uPVC Profile Catalogue →</a>
+    </div>
   </div>
 </section>
 
@@ -607,8 +734,7 @@ gtag('config', 'GTM-N7T9C82T');
       <p>Tell us your project requirements and receive a detailed quotation, samples and export documentation within 24 hours.</p>
       <div class="contact-info">
         <div><b>Company:</b> Henan Wudi New Materials Co., Ltd.</div>
-        <div><b>Phone:</b> <a href="tel:+8615138693347" style="color:#F2A48D;text-decoration:none">+86 151 3869 3347</a></div>
-        <div><b>WhatsApp / WeChat:</b> +86 178 8855 0738</div>
+        <div><b>Phone / WhatsApp / WeChat:</b> <a href="tel:+8617888550738" style="color:#F2A48D;text-decoration:none">+86 178 8855 0738</a></div>
         <div><b>Email:</b> sales4@5dplastic.com</div>
         <div><b>Address:</b> No.5 Jiiereng Avenue, Northwest of Yuanfuzhuang, Fancun Township, Xiangfu District, Kaifeng City, Henan Province, China</div>
         <div><b>Quality is our foundation</b> — 30-year warranty on every tile.</div>
@@ -699,26 +825,13 @@ gtag('config', 'GTM-N7T9C82T');
 </script>
 
 <!-- Floating contact buttons: WhatsApp / Zalo / Email -->
-<button type="button" class="wa-float" id="waFloat" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+<a class="wa-float" href="https://wa.me/8617888550738?text=Hello%2C%20I%20want%20a%20quotation%20for%20ASA%20synthetic%20resin%20roof%20tiles." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
   <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.1.6 4.1 1.6 5.9L4 29l8.4-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.3.8.8-4.2-.2-.4c-1-1.6-1.5-3.4-1.5-5.3 0-5.5 4.6-10 10.5-10s10.5 4.5 10.5 10-4.6 10.7-10.4 10.7zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.8.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.5.3-.5.9-1.8.1-.2 0-.5 0-.6s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4a3.9 3.9 0 0 0-1.2 2.9c0 1.7 1.2 3.3 1.4 3.6s2.4 3.8 5.9 5.2c2.2.9 3 .9 4.1.8.7-.1 1.9-.8 2.2-1.6s.3-1.5.2-1.6-.3-.3-.6-.5z"/></svg>
 </a>
 <a class="zalo-float" href="https://zalo.me/8617888550738" target="_blank" rel="noopener" aria-label="Chat on Zalo (Vietnam)"><b>Zalo</b></a>
 <button type="button" class="email-float" id="emailFloat" aria-label="Show email address">
   <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
 </button>
-
-<!-- WhatsApp popup -->
-<div class="wa-modal" id="waModal" role="dialog" aria-modal="true" aria-label="Chat on WhatsApp">
-  <div class="wa-card">
-    <button type="button" class="wa-close" id="waClose" aria-label="Close">&times;</button>
-    <h3>Chat on WhatsApp</h3>
-    <p>Choose a number to start chatting with us.</p>
-    <div class="wa-actions">
-      <a href="https://wa.me/8617888550738?text=Hello%2C%20I%20want%20a%20quotation%20for%20ASA%20synthetic%20resin%20roof%20tiles." target="_blank" rel="noopener"><span class="num">+86 178 8855 0738</span><span class="lbl">Main WhatsApp</span></a>
-      <a class="alt" href="https://wa.me/8615138693347?text=Hello%2C%20I%20want%20a%20quotation%20for%20ASA%20synthetic%20resin%20roof%20tiles." target="_blank" rel="noopener"><span class="num">+86 151 3869 3347</span><span class="lbl">Second WhatsApp</span></a>
-    </div>
-  </div>
-</div>
 
 <!-- Email popup -->
 <div class="email-modal" id="emailModal" role="dialog" aria-modal="true" aria-label="Contact email">
@@ -773,18 +886,6 @@ gtag('config', 'GTM-N7T9C82T');
   // quick contact buttons (WhatsApp / Zalo links + email button) are covered by the
   // document-level click listener above (wa.me / zalo.me / #emailFloat). The new
   // "Show Email Address" button opens the same modal, so wire it to the same modal.
-
-  // WhatsApp popup: choose between the two WhatsApp numbers
-  (function(){
-    var modal = document.getElementById('waModal');
-    var openBtn = document.getElementById('waFloat');
-    var closeBtn = document.getElementById('waClose');
-    if(!modal || !openBtn) return;
-    openBtn.addEventListener('click', function(){ modal.classList.add('open'); });
-    closeBtn.addEventListener('click', function(){ modal.classList.remove('open'); });
-    modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
-    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
-  })();
 
   // Email popup: show address + copy to clipboard (works even without a mail app)
   (function(){
